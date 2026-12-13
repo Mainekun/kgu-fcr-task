@@ -1,15 +1,137 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Form</title>
-    <link rel="stylsheet" href="css/styles.css">
+    <title>Книжный клуб «Берсерки» — Анкета</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header></header>
-    <nav></nav>
-    <main></main>
-    <footer></footer>
+    <div class="page">
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="assets/logo.svg" alt="Логотип книжного клуба Берсерки" width="40" height="40">
+                <div class="brand-text">
+                    <span class="brand-title">Клуб «Берсерки»</span>
+                    <span class="brand-subtitle">Анкета читателя</span>
+                </div>
+            </a>
+        </header>
+
+        <nav class="site-nav" aria-label="Основная навигация">
+            <a class="nav-link" href="index.html">Главная</a>
+            <a class="nav-link" href="profile.html">Профиль</a>
+            <a class="nav-link active" href="form.html">Анкета</a>
+        </nav>
+
+        <main class="main-content">
+            <section class="card page-intro">
+                <h1>Анкета на вступление</h1>
+                <p>Заполните поля ниже, чтобы создать профиль участника и подобрать читательскую группу.</p>
+            </section>
+
+            <form class="card form" action="profile.html" method="get">
+                <div class="form-field">
+                    <label for="full-name">Имя и фамилия</label>
+                    <input type="text" id="full-name" name="full-name" placeholder="Например, Гатс Гамбинович" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="nickname">Прозвище в клубе</label>
+                    <input type="text" id="nickname" name="nickname" placeholder="Например, Хранитель Закладок">
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" name="email" placeholder="reader@example.com" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" placeholder="Придумайте пароль" minlength="6" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="books-count">Количество прочитанных за лето книг</label>
+                    <input type="number" id="books-count" name="books-count" min="0" max="500" placeholder="0" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="birth-date">Дата рождения</label>
+                    <input type="date" id="birth-date" name="birth-date" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="genre">Любимый жанр</label>
+                    <select id="genre" name="genre" required>
+                        <option value="" disabled selected>Выберите жанр</option>
+                        <option value="fantasy">Фантастика</option>
+                        <option value="detective">Детектив</option>
+                        <option value="classic">Классика</option>
+                        <option value="nonfiction">Нон-фикшн</option>
+                        <option value="high-fantasy">Фэнтези</option>
+                        <option value="poetry">Поэзия</option>
+                    </select>
+                </div>
+
+                <fieldset class="form-fieldset">
+                    <legend>Предпочитаемый формат чтения</legend>
+                    <label class="choice-item">
+                        <input type="radio" name="format" value="paper" checked>
+                        <span>Бумажные книги</span>
+                    </label>
+                    <label class="choice-item">
+                        <input type="radio" name="format" value="ebook">
+                        <span>Электронные книги</span>
+                    </label>
+                    <label class="choice-item">
+                        <input type="radio" name="format" value="audio">
+                        <span>Аудиокниги</span>
+                    </label>
+                </fieldset>
+
+                <div class="form-field">
+                    <label class="choice-item checkbox-item" for="consent">
+                        <input type="checkbox" id="consent" name="consent" required>
+                        <span>Согласен на обработку персональных данных и правила клуба</span>
+                    </label>
+                </div>
+
+                <div class="form-field">
+                    <label for="about">Немного о себе и любимой книге</label>
+                    <textarea id="about" name="about" rows="4" placeholder="Расскажите, какая книга запомнилась вам больше всего и почему..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button class="btn btn-primary" type="submit">Отправить анкету</button>
+                    <button class="btn btn-outline" type="reset">Сбросить</button>
+                </div>
+            </form>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-top">
+                <a class="brand" href="index.html">
+                    <img class="brand-logo" src="assets/logo.svg" alt="Логотип книжного клуба Берсерки" width="36" height="36">
+                    <div class="brand-text">
+                        <span class="brand-title">Клуб «Берсерки»</span>
+                        <span class="brand-subtitle">Читаем вместе с 2021 года</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="footer-nav" aria-label="Навигация в футере">
+                <a href="index.html">Главная</a>
+                <a href="profile.html">Профиль</a>
+                <a href="form.html">Анкета</a>
+            </nav>
+            <div class="footer-contacts">
+                <p>Email: <a href="mailto:hello@litera-club.ru">hello@litera-club.ru</a></p>
+                <p>Телефон: <a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+                <p>Адрес: ул. Книжная, д. 12, уютный зал № 3</p>
+                <p class="copyright">© 2026 Книжный клуб «Берсерки»</p>
+            </div>
+        </footer>
+    </div>
 </body>
 </html>

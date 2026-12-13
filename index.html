@@ -1,15 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MainPage</title>
-    <link rel="stylsheet" href="css/styles.css">
+    <title>Книжный клуб «Берсерки» — Главная</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header></header>
-    <nav></nav>
-    <main></main>
-    <footer></footer>
+    <div class="page">
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="assets/logo.svg" alt="Логотип книжного клуба Берсерки" width="40" height="40">
+                <div class="brand-text">
+                    <span class="brand-title">Клуб «Берсерки»</span>
+                    <span class="brand-subtitle">Анкета читателя</span>
+                </div>
+            </a>
+        </header>
+
+        <nav class="site-nav" aria-label="Основная навигация">
+            <a class="nav-link active" href="index.html">Главная</a>
+            <a class="nav-link" href="profile.html">Профиль</a>
+            <a class="nav-link" href="form.html">Анкета</a>
+        </nav>
+
+        <main class="main-content">
+            <section class="card hero-card">
+                <img class="hero-image" src="assets/hero-books.svg" alt="Стопка книг и открытая книга с закладкой" width="390" height="200">
+                <span class="badge">Набор участников</span>
+                <h1>Добро пожаловать в книжный клуб «Берсерки»</h1>
+                <p class="lead">
+                    Эта анкета создана для вступления в наш городской книжный клуб. Ответьте на несколько вопросов о любимых жанрах, темпе и формате чтения — так мы подберём для вас подходящую читательскую группу.
+                </p>
+                <div class="cta-group">
+                    <a class="btn btn-primary" href="form.html">Заполнить анкету</a>
+                    <a class="btn btn-secondary" href="profile.html">Пример профиля</a>
+                </div>
+            </section>
+
+            <section class="card info-card">
+                <h2>Что ждёт участников клуба</h2>
+                <ul class="feature-list">
+                    <li>
+                        <strong>Еженедельные встречи</strong>
+                        <span>Уютные обсуждения прочитанного каждую субботу за чашкой чая или кофе.</span>
+                    </li>
+                    <li>
+                        <strong>Обмен книгами</strong>
+                        <span>Полка буккроссинга и рекомендации проверенных изданий от участников.</span>
+                    </li>
+                    <li>
+                        <strong>Группы по интересам</strong>
+                        <span>Тематические кружки от научной фантастики и детективов до классики и нон-фикшна.</span>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-top">
+                <a class="brand" href="index.html">
+                    <img class="brand-logo" src="assets/logo.svg" alt="Логотип книжного клуба Берсерки" width="36" height="36">
+                    <div class="brand-text">
+                        <span class="brand-title">Клуб «Берсерки»</span>
+                        <span class="brand-subtitle">Читаем вместе с 2021 года</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="footer-nav" aria-label="Навигация в футере">
+                <a href="index.html">Главная</a>
+                <a href="profile.html">Профиль</a>
+                <a href="form.html">Анкета</a>
+            </nav>
+            <div class="footer-contacts">
+                <p>Email: <a href="mailto:hello@litera-club.ru">hello@litera-club.ru</a></p>
+                <p>Телефон: <a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+                <p>Адрес: ул. Книжная, д. 12, уютный зал № 3</p>
+                <p class="copyright">© 2026 Книжный клуб «Берсерки»</p>
+            </div>
+        </footer>
+    </div>
 </body>
 </html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <circle cx="60" cy="60" r="58" fill="#e8dfd0" stroke="#234e40" stroke-width="4"/>
+  <circle cx="60" cy="46" r="20" fill="#234e40"/>
+  <path d="M24 102c4-20 18-30 36-30s32 10 36 30" fill="#234e40"/>
+  <!-- Glasses & warm accent -->
+  <circle cx="52" cy="45" r="5.5" fill="none" stroke="#faf7f2" stroke-width="2"/>
+  <circle cx="68" cy="45" r="5.5" fill="none" stroke="#faf7f2" stroke-width="2"/>
+  <line x1="57.5" y1="45" x2="62.5" y2="45" stroke="#faf7f2" stroke-width="2"/>
+  <path d="M48 76l12 8 12-8" fill="none" stroke="#c86d44" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

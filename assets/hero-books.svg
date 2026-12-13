@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 200" width="390" height="200">
+  <rect width="390" height="200" rx="16" fill="#f3ede2"/>
+  <circle cx="315" cy="52" r="36" fill="#e8dfd0"/>
+  <circle cx="72" cy="148" r="44" fill="#e8dfd0"/>
+  <!-- Bottom book -->
+  <rect x="65" y="136" width="260" height="28" rx="6" fill="#234e40"/>
+  <rect x="75" y="142" width="240" height="16" rx="3" fill="#faf7f2"/>
+  <rect x="65" y="136" width="22" height="28" rx="4" fill="#18382d"/>
+  <!-- Middle book -->
+  <rect x="85" y="106" width="220" height="28" rx="6" fill="#c86d44"/>
+  <rect x="95" y="112" width="200" height="16" rx="3" fill="#faf7f2"/>
+  <rect x="283" y="106" width="22" height="28" rx="4" fill="#a85632"/>
+  <!-- Top open book -->
+  <path d="M115 56c0-4 3-7 7-7h69v54h-69c-4 0-7-3-7-7V56z" fill="#ffffff" stroke="#234e40" stroke-width="2.5"/>
+  <path d="M275 56c0-4-3-7-7-7h-69v54h69c4 0 7-3 7-7V56z" fill="#ffffff" stroke="#234e40" stroke-width="2.5"/>
+  <rect x="191" y="49" width="8" height="54" fill="#234e40"/>
+  <!-- Book lines -->
+  <line x1="130" y1="64" x2="178" y2="64" stroke="#c86d44" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="130" y1="74" x2="174" y2="74" stroke="#8a918d" stroke-width="2" stroke-linecap="round"/>
+  <line x1="130" y1="84" x2="168" y2="84" stroke="#8a918d" stroke-width="2" stroke-linecap="round"/>
+  <line x1="212" y1="64" x2="260" y2="64" stroke="#234e40" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="212" y1="74" x2="256" y2="74" stroke="#8a918d" stroke-width="2" stroke-linecap="round"/>
+  <line x1="212" y1="84" x2="250" y2="84" stroke="#8a918d" stroke-width="2" stroke-linecap="round"/>
+  <!-- Bookmark ribbon -->
+  <path d="M244 49v34l-6-4-6 4V49z" fill="#c86d44"/>
+  <!-- Sparkles -->
+  <circle cx="102" cy="40" r="3" fill="#c86d44"/>
+  <circle cx="294" cy="36" r="4" fill="#234e40"/>
+  <circle cx="312" cy="84" r="2.5" fill="#c86d44"/>
+</svg>
